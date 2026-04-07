@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <!-- Header / Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Temperature Converter"
+        android:textColor="#1A1C1E"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="48dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSubTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chuyển đổi nhiệt độ nhanh chóng"
+        android:textColor="#74777F"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Celsius Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilCelsius"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Độ C (Celsius)"
+        android:layout_marginTop="64dp"
+        app:boxStrokeColor="#0061FF"
+        app:hintTextColor="#0061FF"
+        app:layout_constraintTop_toBottomOf="@id/tvSubTitle">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etCelsius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal|numberSigned"
+            android:textSize="18sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Fahrenheit Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilFahrenheit"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Độ F (Fahrenheit)"
+        android:layout_marginTop="16dp"
+        app:boxStrokeColor="#0061FF"
+        app:hintTextColor="#0061FF"
+        app:layout_constraintTop_toBottomOf="@id/tilCelsius">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etFahrenheit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal|numberSigned"
+            android:textSize="18sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Buttons Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@id/tilFahrenheit">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCtoF"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="C sang F"
+            android:textAllCaps="false"
+            android:layout_marginEnd="8dp"
+            app:cornerRadius="16dp"
+            android:backgroundTint="#0061FF" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFtoC"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="F sang C"
+            android:textAllCaps="false"
+            android:layout_marginStart="8dp"
+            app:cornerRadius="16dp"
+            app:rippleColor="#0061FF" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

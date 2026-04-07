@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Tên quốc gia -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tên quốc gia"
+        android:textColor="#37474F"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp"/>
+
+    <EditText
+        android:id="@+id/etCountryName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập tên quốc gia..."
+        android:inputType="textCapWords"
+        android:background="@drawable/bg_edittext"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="12dp"
+        android:textSize="15sp"
+        android:textColor="#212121"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Dân số -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dân số (người)"
+        android:textColor="#37474F"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp"/>
+
+    <EditText
+        android:id="@+id/etPopulation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập dân số..."
+        android:inputType="number"
+        android:background="@drawable/bg_edittext"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="12dp"
+        android:textSize="15sp"
+        android:textColor="#212121"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Thông báo chọn hình -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Biểu tượng quốc gia"
+        android:textColor="#37474F"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- Spinner chọn icon -->
+    <Spinner
+        android:id="@+id/spinnerFlag"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_edittext"
+        android:paddingHorizontal="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Preview icon đã chọn -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Xem trước: "
+            android:textColor="#757575"
+            android:textSize="13sp"/>
+
+        <ImageView
+            android:id="@+id/imgPreview"
+            android:layout_width="50dp"
+            android:layout_height="34dp"
+            android:scaleType="centerCrop"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+</LinearLayout>
